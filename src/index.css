@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  user-select: none;
+}
+
+.hud-panel {
+  background: rgba(8, 14, 26, 0.72);
+  border: 1px solid rgba(90, 150, 255, 0.25);
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+  color: #cfe3ff;
+}
+
+.mono { font-variant-numeric: tabular-nums; font-family: "Consolas", "Courier New", monospace; }
+
+.log-scroll::-webkit-scrollbar { width: 4px; }
+.log-scroll::-webkit-scrollbar-thumb { background: rgba(120,170,255,.35); border-radius: 2px; }
+
+@keyframes bannerIn {
+  0% { opacity: 0; transform: translateY(18px) scale(.96); }
+  12% { opacity: 1; transform: translateY(0) scale(1); }
+  85% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.banner-anim { animation: bannerIn 4s ease forwards; }
+
+@keyframes pulseRed { 0%,100% { box-shadow: 0 0 24px rgba(255,80,40,.55);} 50% { box-shadow: 0 0 60px rgba(255,120,40,.9);} }
+.ignite-btn { animation: pulseRed 2s infinite; }
